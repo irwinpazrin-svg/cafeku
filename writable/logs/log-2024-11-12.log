@@ -1,0 +1,40 @@
+ERROR - 2024-11-12 05:38:42 --> Meja dengan nomor 1 tidak ditemukan.
+CRITICAL - 2024-11-12 06:17:38 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 12288 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2024-11-12 06:17:45 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 20480 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2024-11-12 06:18:23 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 12288 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2024-11-12 06:18:25 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 12288 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2024-11-12 06:21:56 --> Call to undefined method App\Models\MejaModel::getAllMeja
+#0 D:\xampp1\htdocs\cafein\app\Controllers\meja.php(18): CodeIgniter\Model->__call('getAllMeja', Array)
+#1 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Meja->index()
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Meja))
+#3 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-11-12 06:25:49 --> Cannot declare class App\Controllers\Meja, because the name is already in use
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2024-11-12 06:27:02 --> Call to undefined method App\Models\MejaModel::getAllMeja
+#0 D:\xampp1\htdocs\cafein\app\Controllers\meja.php(18): CodeIgniter\Model->__call('getAllMeja', Array)
+#1 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Meja->index()
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Meja))
+#3 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-11-12 06:30:37 --> Call to undefined method App\Models\MejaModel::updateStatusMeja
+#0 D:\xampp1\htdocs\cafein\app\Controllers\meja.php(40): CodeIgniter\Model->__call('updateStatusMej...', Array)
+#1 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Meja->ubahStatusMeja()
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Meja))
+#3 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-11-12 06:33:31 --> Cannot declare class App\Controllers\Meja, because the name is already in use
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}

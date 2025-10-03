@@ -1,0 +1,452 @@
+CRITICAL - 2024-11-06 11:50:29 --> The framework needs the following extension(s) installed and loaded: intl.
+#0 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(219): CodeIgniter\Exceptions\FrameworkException::forMissingExtension('intl')
+#1 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(177): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+#2 D:\xampp1\htdocs\cafein\system\bootstrap.php(146): CodeIgniter\CodeIgniter->initialize()
+#3 D:\xampp1\htdocs\cafein\index.php(28): require('D:\\xampp1\\htdoc...')
+#4 {main}
+CRITICAL - 2024-11-06 11:50:36 --> The framework needs the following extension(s) installed and loaded: intl.
+#0 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(219): CodeIgniter\Exceptions\FrameworkException::forMissingExtension('intl')
+#1 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(177): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+#2 D:\xampp1\htdocs\cafein\system\bootstrap.php(146): CodeIgniter\CodeIgniter->initialize()
+#3 D:\xampp1\htdocs\cafein\index.php(28): require('D:\\xampp1\\htdoc...')
+#4 {main}
+CRITICAL - 2024-11-06 09:43:29 --> Undefined variable: totalTime
+#0 D:\xampp1\htdocs\cafein\system\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\xampp1\\htdoc...', 40, Array)
+#1 D:\xampp1\htdocs\cafein\system\Debug\Toolbar.php(497): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\Debug\Toolbar.php(460): CodeIgniter\Debug\Toolbar->format(Array, 'html')
+#3 D:\xampp1\htdocs\cafein\app\Config\Events.php(48): CodeIgniter\Debug\Toolbar->respond()
+#4 D:\xampp1\htdocs\cafein\system\Events\Events.php(149): CodeIgniter\Events\Events::Config\{closure}()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(300): CodeIgniter\Events\Events::trigger('pre_system')
+#6 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-06 09:45:18 --> Undefined variable: totalTime
+#0 D:\xampp1\htdocs\cafein\system\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\xampp1\\htdoc...', 40, Array)
+#1 D:\xampp1\htdocs\cafein\system\Debug\Toolbar.php(497): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\Debug\Toolbar.php(460): CodeIgniter\Debug\Toolbar->format(Array, 'html')
+#3 D:\xampp1\htdocs\cafein\app\Config\Events.php(48): CodeIgniter\Debug\Toolbar->respond()
+#4 D:\xampp1\htdocs\cafein\system\Events\Events.php(149): CodeIgniter\Events\Events::Config\{closure}()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(300): CodeIgniter\Events\Events::trigger('pre_system')
+#6 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-06 09:51:48 --> Undefined variable: totalTime
+#0 D:\xampp1\htdocs\cafein\system\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\xampp1\\htdoc...', 40, Array)
+#1 D:\xampp1\htdocs\cafein\system\Debug\Toolbar.php(497): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\Debug\Toolbar.php(460): CodeIgniter\Debug\Toolbar->format(Array, 'html')
+#3 D:\xampp1\htdocs\cafein\app\Config\Events.php(48): CodeIgniter\Debug\Toolbar->respond()
+#4 D:\xampp1\htdocs\cafein\system\Events\Events.php(149): CodeIgniter\Events\Events::Config\{closure}()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(300): CodeIgniter\Events\Events::trigger('pre_system')
+#6 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-06 09:52:22 --> file_get_contents(): read of 8192 bytes failed with errno=13 Permission denied
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'file_get_conten...', 'D:\\xampp1\\htdoc...', 460, Array)
+#1 D:\xampp1\htdocs\cafein\system\Debug\Toolbar.php(460): file_get_contents('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\app\Config\Events.php(48): CodeIgniter\Debug\Toolbar->respond()
+#3 D:\xampp1\htdocs\cafein\system\Events\Events.php(149): CodeIgniter\Events\Events::Config\{closure}()
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(300): CodeIgniter\Events\Events::trigger('pre_system')
+#5 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-11-06 11:15:42 --> Undefined property: App\Controllers\Dashboard::$db
+#0 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(103): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\xampp1\\htdoc...', 103, Array)
+#1 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(43): App\Controllers\Dashboard->updateStatusMeja('12', 1)
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#3 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-11-06 11:15:45 --> Undefined property: App\Controllers\Dashboard::$db
+#0 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(103): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\xampp1\\htdoc...', 103, Array)
+#1 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(43): App\Controllers\Dashboard->updateStatusMeja('12', 1)
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#3 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-11-06 11:15:45 --> Undefined property: App\Controllers\Dashboard::$db
+#0 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(103): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\xampp1\\htdoc...', 103, Array)
+#1 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(43): App\Controllers\Dashboard->updateStatusMeja('12', 1)
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#3 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-11-06 11:15:46 --> Undefined property: App\Controllers\Dashboard::$db
+#0 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(103): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\xampp1\\htdoc...', 103, Array)
+#1 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(43): App\Controllers\Dashboard->updateStatusMeja('12', 1)
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#3 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-11-06 11:15:47 --> Undefined property: App\Controllers\Dashboard::$db
+#0 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(103): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\xampp1\\htdoc...', 103, Array)
+#1 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(43): App\Controllers\Dashboard->updateStatusMeja('12', 1)
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#3 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-11-06 11:15:47 --> Undefined property: App\Controllers\Dashboard::$db
+#0 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(103): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\xampp1\\htdoc...', 103, Array)
+#1 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(43): App\Controllers\Dashboard->updateStatusMeja('12', 1)
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#3 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-11-06 11:15:47 --> Undefined property: App\Controllers\Dashboard::$db
+#0 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(103): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\xampp1\\htdoc...', 103, Array)
+#1 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(43): App\Controllers\Dashboard->updateStatusMeja('12', 1)
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#3 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-11-06 11:24:58 --> Undefined variable: mejaStatus
+#0 D:\xampp1\htdocs\cafein\app\Views\dashboard.php(261): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\xampp1\\htdoc...', 261, Array)
+#1 D:\xampp1\htdocs\cafein\system\View\View.php(214): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 D:\xampp1\htdocs\cafein\system\Common.php(1097): CodeIgniter\View\View->render('dashboard', Array, true)
+#4 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(33): view('dashboard', Array)
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#7 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-11-06 11:28:19 --> Undefined variable: mejaStatus
+#0 D:\xampp1\htdocs\cafein\app\Views\dashboard.php(261): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\xampp1\\htdoc...', 261, Array)
+#1 D:\xampp1\htdocs\cafein\system\View\View.php(214): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 D:\xampp1\htdocs\cafein\system\Common.php(1097): CodeIgniter\View\View->render('dashboard', Array, true)
+#4 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(33): view('dashboard', Array)
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#7 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-11-06 18:39:20 --> Class 'App\Models\MejaStatusModel' not found
+#0 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(801): App\Controllers\Dashboard->__construct()
+#1 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(401): CodeIgniter\CodeIgniter->createController()
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2024-11-06 18:40:33 --> Class 'App\Models\MejaStatusModel' not found
+#0 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(801): App\Controllers\Dashboard->__construct()
+#1 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(401): CodeIgniter\CodeIgniter->createController()
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2024-11-06 18:40:34 --> Class 'App\Models\MejaStatusModel' not found
+#0 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(801): App\Controllers\Dashboard->__construct()
+#1 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(401): CodeIgniter\CodeIgniter->createController()
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2024-11-06 18:40:35 --> Class 'App\Models\MejaStatusModel' not found
+#0 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(801): App\Controllers\Dashboard->__construct()
+#1 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(401): CodeIgniter\CodeIgniter->createController()
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 {main}
+ERROR - 2024-11-06 21:00:25 --> Unknown column 'noMeja' in 'field list'
+CRITICAL - 2024-11-06 21:00:25 --> Unknown column 'noMeja' in 'field list'
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT noMeja, ...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT noMeja, ...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT noMeja, ...')
+#3 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(34): CodeIgniter\Database\BaseConnection->query('SELECT noMeja, ...')
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2024-11-06 21:01:56 --> Unknown column 'waktu_dipesan' in 'field list'
+CRITICAL - 2024-11-06 21:01:56 --> Unknown column 'waktu_dipesan' in 'field list'
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT noMeja, ...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT noMeja, ...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT noMeja, ...')
+#3 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(34): CodeIgniter\Database\BaseConnection->query('SELECT noMeja, ...')
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2024-11-06 21:01:58 --> Unknown column 'waktu_dipesan' in 'field list'
+CRITICAL - 2024-11-06 21:01:58 --> Unknown column 'waktu_dipesan' in 'field list'
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT noMeja, ...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT noMeja, ...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT noMeja, ...')
+#3 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(34): CodeIgniter\Database\BaseConnection->query('SELECT noMeja, ...')
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2024-11-06 21:02:13 --> Unknown column 'waktu_dipesan' in 'field list'
+CRITICAL - 2024-11-06 21:02:13 --> Unknown column 'waktu_dipesan' in 'field list'
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT noMeja, ...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT noMeja, ...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT noMeja, ...')
+#3 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(34): CodeIgniter\Database\BaseConnection->query('SELECT noMeja, ...')
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2024-11-06 21:04:38 --> Unknown column 'waktu_dipesan' in 'field list'
+CRITICAL - 2024-11-06 21:04:38 --> Unknown column 'waktu_dipesan' in 'field list'
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT noMeja, ...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT noMeja, ...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT noMeja, ...')
+#3 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(34): CodeIgniter\Database\BaseConnection->query('SELECT noMeja, ...')
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2024-11-06 21:04:40 --> Unknown column 'waktu_dipesan' in 'field list'
+CRITICAL - 2024-11-06 21:04:40 --> Unknown column 'waktu_dipesan' in 'field list'
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT noMeja, ...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT noMeja, ...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT noMeja, ...')
+#3 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(34): CodeIgniter\Database\BaseConnection->query('SELECT noMeja, ...')
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2024-11-06 21:04:40 --> Unknown column 'waktu_dipesan' in 'field list'
+CRITICAL - 2024-11-06 21:04:40 --> Unknown column 'waktu_dipesan' in 'field list'
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT noMeja, ...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT noMeja, ...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT noMeja, ...')
+#3 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(34): CodeIgniter\Database\BaseConnection->query('SELECT noMeja, ...')
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2024-11-06 21:04:40 --> Unknown column 'waktu_dipesan' in 'field list'
+CRITICAL - 2024-11-06 21:04:40 --> Unknown column 'waktu_dipesan' in 'field list'
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT noMeja, ...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT noMeja, ...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT noMeja, ...')
+#3 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(34): CodeIgniter\Database\BaseConnection->query('SELECT noMeja, ...')
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2024-11-06 21:04:40 --> Unknown column 'waktu_dipesan' in 'field list'
+CRITICAL - 2024-11-06 21:04:40 --> Unknown column 'waktu_dipesan' in 'field list'
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT noMeja, ...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT noMeja, ...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT noMeja, ...')
+#3 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(34): CodeIgniter\Database\BaseConnection->query('SELECT noMeja, ...')
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2024-11-06 21:04:41 --> Unknown column 'waktu_dipesan' in 'field list'
+CRITICAL - 2024-11-06 21:04:41 --> Unknown column 'waktu_dipesan' in 'field list'
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT noMeja, ...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT noMeja, ...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT noMeja, ...')
+#3 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(34): CodeIgniter\Database\BaseConnection->query('SELECT noMeja, ...')
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2024-11-06 21:04:41 --> Unknown column 'waktu_dipesan' in 'field list'
+CRITICAL - 2024-11-06 21:04:41 --> Unknown column 'waktu_dipesan' in 'field list'
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT noMeja, ...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT noMeja, ...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT noMeja, ...')
+#3 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(34): CodeIgniter\Database\BaseConnection->query('SELECT noMeja, ...')
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2024-11-06 21:04:41 --> Unknown column 'waktu_dipesan' in 'field list'
+CRITICAL - 2024-11-06 21:04:41 --> Unknown column 'waktu_dipesan' in 'field list'
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT noMeja, ...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT noMeja, ...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT noMeja, ...')
+#3 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(34): CodeIgniter\Database\BaseConnection->query('SELECT noMeja, ...')
+#4 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2024-11-06 21:14:21 --> Undefined variable: tables
+#0 D:\xampp1\htdocs\cafein\app\Views\dashboard.php(70): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\xampp1\\htdoc...', 70, Array)
+#1 D:\xampp1\htdocs\cafein\system\View\View.php(214): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 D:\xampp1\htdocs\cafein\system\Common.php(1097): CodeIgniter\View\View->render('dashboard', Array, true)
+#4 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(33): view('dashboard', Array)
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#7 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2024-11-06 21:21:32 --> Column 'noMeja' cannot be null
+CRITICAL - 2024-11-06 21:21:32 --> Column 'noMeja' cannot be null
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `an...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `an...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `an...')
+#3 D:\xampp1\htdocs\cafein\system\Database\BaseBuilder.php(1759): CodeIgniter\Database\BaseConnection->query('INSERT INTO `an...', Array, false)
+#4 D:\xampp1\htdocs\cafein\system\Model.php(239): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\xampp1\htdocs\cafein\system\BaseModel.php(738): CodeIgniter\Model->doInsert(Array)
+#6 D:\xampp1\htdocs\cafein\system\Model.php(620): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(48): CodeIgniter\Model->insert(Array)
+#8 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#9 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#10 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2024-11-06 21:23:49 --> Undefined variable: tables
+#0 D:\xampp1\htdocs\cafein\app\Views\dashboard.php(222): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\xampp1\\htdoc...', 222, Array)
+#1 D:\xampp1\htdocs\cafein\system\View\View.php(214): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 D:\xampp1\htdocs\cafein\system\Common.php(1097): CodeIgniter\View\View->render('dashboard', Array, true)
+#4 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(33): view('dashboard', Array)
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#7 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-11-06 21:24:39 --> Undefined variable: tables
+#0 D:\xampp1\htdocs\cafein\app\Views\dashboard.php(233): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\xampp1\\htdoc...', 233, Array)
+#1 D:\xampp1\htdocs\cafein\system\View\View.php(214): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 D:\xampp1\htdocs\cafein\system\Common.php(1097): CodeIgniter\View\View->render('dashboard', Array, true)
+#4 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(33): view('dashboard', Array)
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#7 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-11-06 21:25:10 --> Undefined index: nama
+#0 D:\xampp1\htdocs\cafein\app\Views\dashboard.php(265): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index...', 'D:\\xampp1\\htdoc...', 265, Array)
+#1 D:\xampp1\htdocs\cafein\system\View\View.php(214): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 D:\xampp1\htdocs\cafein\system\Common.php(1097): CodeIgniter\View\View->render('dashboard', Array, true)
+#4 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(33): view('dashboard', Array)
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->index()
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#7 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2024-11-06 21:31:50 --> Column 'noMeja' cannot be null
+CRITICAL - 2024-11-06 21:31:50 --> Column 'noMeja' cannot be null
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `an...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `an...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `an...')
+#3 D:\xampp1\htdocs\cafein\system\Database\BaseBuilder.php(1759): CodeIgniter\Database\BaseConnection->query('INSERT INTO `an...', Array, false)
+#4 D:\xampp1\htdocs\cafein\system\Model.php(239): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\xampp1\htdocs\cafein\system\BaseModel.php(738): CodeIgniter\Model->doInsert(Array)
+#6 D:\xampp1\htdocs\cafein\system\Model.php(620): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(48): CodeIgniter\Model->insert(Array)
+#8 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#9 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#10 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2024-11-06 21:31:51 --> Column 'noMeja' cannot be null
+CRITICAL - 2024-11-06 21:31:51 --> Column 'noMeja' cannot be null
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `an...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `an...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `an...')
+#3 D:\xampp1\htdocs\cafein\system\Database\BaseBuilder.php(1759): CodeIgniter\Database\BaseConnection->query('INSERT INTO `an...', Array, false)
+#4 D:\xampp1\htdocs\cafein\system\Model.php(239): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\xampp1\htdocs\cafein\system\BaseModel.php(738): CodeIgniter\Model->doInsert(Array)
+#6 D:\xampp1\htdocs\cafein\system\Model.php(620): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(48): CodeIgniter\Model->insert(Array)
+#8 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#9 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#10 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2024-11-06 21:32:10 --> Column 'noMeja' cannot be null
+CRITICAL - 2024-11-06 21:32:10 --> Column 'noMeja' cannot be null
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `an...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `an...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `an...')
+#3 D:\xampp1\htdocs\cafein\system\Database\BaseBuilder.php(1759): CodeIgniter\Database\BaseConnection->query('INSERT INTO `an...', Array, false)
+#4 D:\xampp1\htdocs\cafein\system\Model.php(239): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\xampp1\htdocs\cafein\system\BaseModel.php(738): CodeIgniter\Model->doInsert(Array)
+#6 D:\xampp1\htdocs\cafein\system\Model.php(620): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(48): CodeIgniter\Model->insert(Array)
+#8 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#9 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#10 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2024-11-06 21:32:11 --> Column 'noMeja' cannot be null
+CRITICAL - 2024-11-06 21:32:11 --> Column 'noMeja' cannot be null
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `an...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `an...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `an...')
+#3 D:\xampp1\htdocs\cafein\system\Database\BaseBuilder.php(1759): CodeIgniter\Database\BaseConnection->query('INSERT INTO `an...', Array, false)
+#4 D:\xampp1\htdocs\cafein\system\Model.php(239): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\xampp1\htdocs\cafein\system\BaseModel.php(738): CodeIgniter\Model->doInsert(Array)
+#6 D:\xampp1\htdocs\cafein\system\Model.php(620): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(48): CodeIgniter\Model->insert(Array)
+#8 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#9 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#10 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2024-11-06 21:32:11 --> Column 'noMeja' cannot be null
+CRITICAL - 2024-11-06 21:32:11 --> Column 'noMeja' cannot be null
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `an...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `an...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `an...')
+#3 D:\xampp1\htdocs\cafein\system\Database\BaseBuilder.php(1759): CodeIgniter\Database\BaseConnection->query('INSERT INTO `an...', Array, false)
+#4 D:\xampp1\htdocs\cafein\system\Model.php(239): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\xampp1\htdocs\cafein\system\BaseModel.php(738): CodeIgniter\Model->doInsert(Array)
+#6 D:\xampp1\htdocs\cafein\system\Model.php(620): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(48): CodeIgniter\Model->insert(Array)
+#8 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#9 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#10 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2024-11-06 21:32:11 --> Column 'noMeja' cannot be null
+CRITICAL - 2024-11-06 21:32:11 --> Column 'noMeja' cannot be null
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `an...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `an...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `an...')
+#3 D:\xampp1\htdocs\cafein\system\Database\BaseBuilder.php(1759): CodeIgniter\Database\BaseConnection->query('INSERT INTO `an...', Array, false)
+#4 D:\xampp1\htdocs\cafein\system\Model.php(239): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\xampp1\htdocs\cafein\system\BaseModel.php(738): CodeIgniter\Model->doInsert(Array)
+#6 D:\xampp1\htdocs\cafein\system\Model.php(620): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(48): CodeIgniter\Model->insert(Array)
+#8 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#9 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#10 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 {main}
+ERROR - 2024-11-06 21:32:11 --> Column 'noMeja' cannot be null
+CRITICAL - 2024-11-06 21:32:11 --> Column 'noMeja' cannot be null
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `an...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `an...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `an...')
+#3 D:\xampp1\htdocs\cafein\system\Database\BaseBuilder.php(1759): CodeIgniter\Database\BaseConnection->query('INSERT INTO `an...', Array, false)
+#4 D:\xampp1\htdocs\cafein\system\Model.php(239): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\xampp1\htdocs\cafein\system\BaseModel.php(738): CodeIgniter\Model->doInsert(Array)
+#6 D:\xampp1\htdocs\cafein\system\Model.php(620): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(48): CodeIgniter\Model->insert(Array)
+#8 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->tambahPesanan()
+#9 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#10 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2024-11-06 22:23:27 --> Undefined property: App\Controllers\Dashboard::$db
+#0 D:\xampp1\htdocs\cafein\app\Controllers\Dashboard.php(98): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\xampp1\\htdoc...', 98, Array)
+#1 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Dashboard->updateTableStatus()
+#2 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#3 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}

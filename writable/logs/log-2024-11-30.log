@@ -1,0 +1,77 @@
+CRITICAL - 2024-11-30 05:08:54 --> View themes, no current section.
+#0 D:\xampp1\htdocs\cafein\app\Views\meja_view.php(93): CodeIgniter\View\View->endSection()
+#1 D:\xampp1\htdocs\cafein\system\View\View.php(214): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 D:\xampp1\htdocs\cafein\system\Common.php(1097): CodeIgniter\View\View->render('meja_view', Array, true)
+#4 D:\xampp1\htdocs\cafein\app\Controllers\meja.php(19): view('meja_view', Array)
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Meja->index()
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Meja))
+#7 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-11-30 05:10:49 --> View themes, no current section.
+#0 D:\xampp1\htdocs\cafein\app\Views\meja_view.php(87): CodeIgniter\View\View->endSection()
+#1 D:\xampp1\htdocs\cafein\system\View\View.php(214): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 D:\xampp1\htdocs\cafein\system\Common.php(1097): CodeIgniter\View\View->render('meja_view', Array, true)
+#4 D:\xampp1\htdocs\cafein\app\Controllers\meja.php(19): view('meja_view', Array)
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Meja->index()
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Meja))
+#7 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-11-30 05:14:44 --> Undefined index: waktu_mulai
+#0 D:\xampp1\htdocs\cafein\app\Views\meja_view.php(42): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index...', 'D:\\xampp1\\htdoc...', 42, Array)
+#1 D:\xampp1\htdocs\cafein\system\View\View.php(214): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 D:\xampp1\htdocs\cafein\system\Common.php(1097): CodeIgniter\View\View->render('meja_view', Array, true)
+#4 D:\xampp1\htdocs\cafein\app\Controllers\meja.php(19): view('meja_view', Array)
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Meja->index()
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Meja))
+#7 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-11-30 05:16:58 --> Undefined index: waktu_mulai
+#0 D:\xampp1\htdocs\cafein\app\Views\meja_view.php(42): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined index...', 'D:\\xampp1\\htdoc...', 42, Array)
+#1 D:\xampp1\htdocs\cafein\system\View\View.php(214): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 D:\xampp1\htdocs\cafein\system\Common.php(1097): CodeIgniter\View\View->render('meja_view', Array, true)
+#4 D:\xampp1\htdocs\cafein\app\Controllers\meja.php(19): view('meja_view', Array)
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Meja->index()
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Meja))
+#7 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-11-30 05:35:14 --> DateTime::__construct(): Failed to parse time string (@) at position 0 (@): Unexpected character
+#0 D:\xampp1\htdocs\cafein\app\Views\meja_view.php(45): DateTime->__construct('@')
+#1 D:\xampp1\htdocs\cafein\system\View\View.php(214): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 D:\xampp1\htdocs\cafein\system\Common.php(1097): CodeIgniter\View\View->render('meja_view', Array, true)
+#4 D:\xampp1\htdocs\cafein\app\Controllers\meja.php(19): view('meja_view', Array)
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Meja->index()
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Meja))
+#7 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-11-30 05:36:27 --> DateTime::__construct(): Failed to parse time string (@) at position 0 (@): Unexpected character
+#0 D:\xampp1\htdocs\cafein\app\Views\meja_view.php(45): DateTime->__construct('@')
+#1 D:\xampp1\htdocs\cafein\system\View\View.php(214): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 D:\xampp1\htdocs\cafein\system\Common.php(1097): CodeIgniter\View\View->render('meja_view', Array, true)
+#4 D:\xampp1\htdocs\cafein\app\Controllers\meja.php(19): view('meja_view', Array)
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Meja->index()
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Meja))
+#7 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-11-30 05:40:17 --> DateTime::__construct(): Failed to parse time string (@) at position 0 (@): Unexpected character
+#0 D:\xampp1\htdocs\cafein\app\Views\meja_view.php(45): DateTime->__construct('@')
+#1 D:\xampp1\htdocs\cafein\system\View\View.php(214): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\View\View.php(217): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 D:\xampp1\htdocs\cafein\system\Common.php(1097): CodeIgniter\View\View->render('meja_view', Array, true)
+#4 D:\xampp1\htdocs\cafein\app\Controllers\meja.php(19): view('meja_view', Array)
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Meja->index()
+#6 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Meja))
+#7 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}

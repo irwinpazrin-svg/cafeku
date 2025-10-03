@@ -1,0 +1,28 @@
+ERROR - 2024-11-13 23:46:43 --> Unknown column 'updated_at' in 'field list'
+CRITICAL - 2024-11-13 23:46:43 --> Unknown column 'updated_at' in 'field list'
+#0 D:\xampp1\htdocs\cafein\system\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE `meja` S...', 0)
+#1 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `meja` S...')
+#2 D:\xampp1\htdocs\cafein\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `meja` S...')
+#3 D:\xampp1\htdocs\cafein\system\Database\BaseBuilder.php(1901): CodeIgniter\Database\BaseConnection->query('UPDATE `meja` S...', Array, false)
+#4 D:\xampp1\htdocs\cafein\system\Model.php(298): CodeIgniter\Database\BaseBuilder->update()
+#5 D:\xampp1\htdocs\cafein\system\BaseModel.php(865): CodeIgniter\Model->doUpdate(Array, Array)
+#6 D:\xampp1\htdocs\cafein\system\Model.php(646): CodeIgniter\BaseModel->update(Array, Array)
+#7 D:\xampp1\htdocs\cafein\app\Models\MejaModel.php(70): CodeIgniter\Model->update('1', Array)
+#8 D:\xampp1\htdocs\cafein\app\Controllers\meja.php(30): App\Models\MejaModel->updateStatusMeja('1', 'terboking')
+#9 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(824): App\Controllers\Meja->ubahStatusMeja()
+#10 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Meja))
+#11 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(318): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#13 {main}
+CRITICAL - 2024-11-13 23:48:35 --> Undefined variable: totalTime
+#0 D:\xampp1\htdocs\cafein\system\Debug\Toolbar\Views\toolbar.tpl.php(40): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\xampp1\\htdoc...', 40, Array)
+#1 D:\xampp1\htdocs\cafein\system\Debug\Toolbar.php(497): include('D:\\xampp1\\htdoc...')
+#2 D:\xampp1\htdocs\cafein\system\Debug\Toolbar.php(460): CodeIgniter\Debug\Toolbar->format(Array, 'html')
+#3 D:\xampp1\htdocs\cafein\app\Config\Events.php(48): CodeIgniter\Debug\Toolbar->respond()
+#4 D:\xampp1\htdocs\cafein\system\Events\Events.php(149): CodeIgniter\Events\Events::Config\{closure}()
+#5 D:\xampp1\htdocs\cafein\system\CodeIgniter.php(300): CodeIgniter\Events\Events::trigger('pre_system')
+#6 D:\xampp1\htdocs\cafein\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-11-13 23:53:35 --> Meja dengan nomor 1 tidak ditemukan.
+ERROR - 2024-11-13 23:53:52 --> Meja dengan nomor 1 tidak ditemukan.
+ERROR - 2024-11-13 23:54:02 --> Meja dengan nomor 1 tidak ditemukan.
